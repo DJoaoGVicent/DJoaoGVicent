@@ -69,18 +69,3 @@ Trilhando minha jornada desde **2023** como desenvolvedor **Front-end** e **Back
   <img src="https://img.shields.io/badge/Choregraphe-4B5563?style=for-the-badge" height="30" />
 </div>
 
----
-
-### ⚡ GitHub Stats
-
-<div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=DJoaoGVicent&theme=chartreuse-dark&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true"
-    alt="GitHub stats"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=DJoaoGVicent&theme=chartreuse-dark&hide=TeX&layout=compact&langs_count=8&hide_border=true"
-    alt="Top languages"
-  />
-</div>
-
